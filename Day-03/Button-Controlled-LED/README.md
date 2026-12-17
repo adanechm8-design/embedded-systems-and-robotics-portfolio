@@ -54,7 +54,7 @@ The circuit configuration is available in `diagram.json`.
 
 Simulation platform: Wokwi
 
-Wokwi Project Link: **PASTE YOUR WOKWI PROJECT URL HERE**
+Wokwi Project Link: https://wokwi.com/projects/483664390596543489
 
 ## 8. Test Results
 
